@@ -1,0 +1,796 @@
+{
+ "model": "stabilityai/stable-diffusion-xl-base-1.0",
+ "vae": "madebyollin/sdxl-vae-fp16-fix",
+ "size": [
+  1024,
+  576
+ ],
+ "steps": 30,
+ "guidance": 6.5,
+ "style_prefix": "realistic dashcam photo from a car windshield, eye-level forward view, wide angle lens, photorealistic, natural proportions, sharp focus, Vietnam",
+ "negative": "cartoon, illustration, painting, 3d render, anime, deformed body, extra limbs, extra fingers, fused people, distorted face, warped car, melted wheels, duplicate objects, aerial view, top-down view, text, watermark, logo, blurry",
+ "images": [
+  {
+   "file": "g1_01.png",
+   "group": "g1",
+   "prompt": "a parked yellow-and-white city bus at the curb on a Vietnamese residential street, a young child in school uniform stepping out from behind the front of the bus into the road, motorbikes parked on sidewalk, daytime",
+   "seed": 1829
+  },
+  {
+   "file": "g1_02.png",
+   "group": "g1",
+   "prompt": "a stationary bus parked on the right side of a narrow street in Hanoi, a small child running out from behind the rear of the bus into the lane, shop houses, afternoon",
+   "seed": 1830
+  },
+  {
+   "file": "g1_03.png",
+   "group": "g1",
+   "prompt": "a parked yellow-and-white city bus at the curb on a Vietnamese residential street, a young child in school uniform stepping out from behind the front of the bus into the road, motorbikes parked on sidewalk, daytime",
+   "seed": 1831
+  },
+  {
+   "file": "g1_04.png",
+   "group": "g1",
+   "prompt": "a stationary bus parked on the right side of a narrow street in Hanoi, a small child running out from behind the rear of the bus into the lane, shop houses, afternoon",
+   "seed": 1832
+  },
+  {
+   "file": "g1_05.png",
+   "group": "g1",
+   "prompt": "a parked yellow-and-white city bus at the curb on a Vietnamese residential street, a young child in school uniform stepping out from behind the front of the bus into the road, motorbikes parked on sidewalk, daytime",
+   "seed": 1833
+  },
+  {
+   "file": "g1_06.png",
+   "group": "g1",
+   "prompt": "a stationary bus parked on the right side of a narrow street in Hanoi, a small child running out from behind the rear of the bus into the lane, shop houses, afternoon",
+   "seed": 1834
+  },
+  {
+   "file": "g1_07.png",
+   "group": "g1",
+   "prompt": "a parked yellow-and-white city bus at the curb on a Vietnamese residential street, a young child in school uniform stepping out from behind the front of the bus into the road, motorbikes parked on sidewalk, daytime",
+   "seed": 1835
+  },
+  {
+   "file": "g1_08.png",
+   "group": "g1",
+   "prompt": "a stationary bus parked on the right side of a narrow street in Hanoi, a small child running out from behind the rear of the bus into the lane, shop houses, afternoon",
+   "seed": 1836
+  },
+  {
+   "file": "g2_01.png",
+   "group": "g2",
+   "prompt": "Hanoi street at night, heavy rain, visible rain streaks in headlights, a pedestrian in a raincoat crossing the road in front of the car, wet asphalt reflections, street lamps",
+   "seed": 1929
+  },
+  {
+   "file": "g2_02.png",
+   "group": "g2",
+   "prompt": "Ho Chi Minh City street at night in a downpour, two pedestrians holding umbrellas crossing at a zebra crossing, a bus waiting at the side, neon reflections on wet road",
+   "seed": 1930
+  },
+  {
+   "file": "g2_03.png",
+   "group": "g2",
+   "prompt": "Hanoi street at night, heavy rain, visible rain streaks in headlights, a pedestrian in a raincoat crossing the road in front of the car, wet asphalt reflections, street lamps",
+   "seed": 1931
+  },
+  {
+   "file": "g2_04.png",
+   "group": "g2",
+   "prompt": "Ho Chi Minh City street at night in a downpour, two pedestrians holding umbrellas crossing at a zebra crossing, a bus waiting at the side, neon reflections on wet road",
+   "seed": 1932
+  },
+  {
+   "file": "g2_05.png",
+   "group": "g2",
+   "prompt": "Hanoi street at night, heavy rain, visible rain streaks in headlights, a pedestrian in a raincoat crossing the road in front of the car, wet asphalt reflections, street lamps",
+   "seed": 1933
+  },
+  {
+   "file": "g2_06.png",
+   "group": "g2",
+   "prompt": "Ho Chi Minh City street at night in a downpour, two pedestrians holding umbrellas crossing at a zebra crossing, a bus waiting at the side, neon reflections on wet road",
+   "seed": 1934
+  },
+  {
+   "file": "g2_07.png",
+   "group": "g2",
+   "prompt": "Hanoi street at night, heavy rain, visible rain streaks in headlights, a pedestrian in a raincoat crossing the road in front of the car, wet asphalt reflections, street lamps",
+   "seed": 1935
+  },
+  {
+   "file": "g2_08.png",
+   "group": "g2",
+   "prompt": "Ho Chi Minh City street at night in a downpour, two pedestrians holding umbrellas crossing at a zebra crossing, a bus waiting at the side, neon reflections on wet road",
+   "seed": 1936
+  },
+  {
+   "file": "g3_01.png",
+   "group": "g3",
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along one side, several people walking, street vendor, tube houses, electric wires overhead",
+   "seed": 2029
+  },
+  {
+   "file": "g3_02.png",
+   "group": "g3",
+   "prompt": "narrow residential lane in Hanoi Old Quarter, daytime, a parked white car and a parked van, pedestrians walking on the road, small shops",
+   "seed": 2030
+  },
+  {
+   "file": "g3_03.png",
+   "group": "g3",
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along one side, several people walking, street vendor, tube houses, electric wires overhead",
+   "seed": 2031
+  },
+  {
+   "file": "g3_04.png",
+   "group": "g3",
+   "prompt": "narrow residential lane in Hanoi Old Quarter, daytime, a parked white car and a parked van, pedestrians walking on the road, small shops",
+   "seed": 2032
+  },
+  {
+   "file": "g3_05.png",
+   "group": "g3",
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along one side, several people walking, street vendor, tube houses, electric wires overhead",
+   "seed": 2033
+  },
+  {
+   "file": "g3_06.png",
+   "group": "g3",
+   "prompt": "narrow residential lane in Hanoi Old Quarter, daytime, a parked white car and a parked van, pedestrians walking on the road, small shops",
+   "seed": 2034
+  },
+  {
+   "file": "g3_07.png",
+   "group": "g3",
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along one side, several people walking, street vendor, tube houses, electric wires overhead",
+   "seed": 2035
+  },
+  {
+   "file": "g3_08.png",
+   "group": "g3",
+   "prompt": "narrow residential lane in Hanoi Old Quarter, daytime, a parked white car and a parked van, pedestrians walking on the road, small shops",
+   "seed": 2036
+  },
+  {
+   "file": "g4_01.png",
+   "group": "g4",
+   "prompt": "Vietnamese rural highway in dense morning fog, a bus and cars ahead with lights on, a person standing on the roadside, low visibility",
+   "seed": 2129
+  },
+  {
+   "file": "g4_02.png",
+   "group": "g4",
+   "prompt": "Vietnamese city road at sunset with strong backlight, sun glare in front of the camera, silhouettes of a bus, cars and a pedestrian crossing",
+   "seed": 2130
+  },
+  {
+   "file": "g4_03.png",
+   "group": "g4",
+   "prompt": "Vietnamese rural highway in dense morning fog, a bus and cars ahead with lights on, a person standing on the roadside, low visibility",
+   "seed": 2131
+  },
+  {
+   "file": "g4_04.png",
+   "group": "g4",
+   "prompt": "Vietnamese city road at sunset with strong backlight, sun glare in front of the camera, silhouettes of a bus, cars and a pedestrian crossing",
+   "seed": 2132
+  },
+  {
+   "file": "g4_05.png",
+   "group": "g4",
+   "prompt": "Vietnamese rural highway in dense morning fog, a bus and cars ahead with lights on, a person standing on the roadside, low visibility",
+   "seed": 2133
+  },
+  {
+   "file": "g4_06.png",
+   "group": "g4",
+   "prompt": "Vietnamese city road at sunset with strong backlight, sun glare in front of the camera, silhouettes of a bus, cars and a pedestrian crossing",
+   "seed": 2134
+  },
+  {
+   "file": "g4_07.png",
+   "group": "g4",
+   "prompt": "Vietnamese rural highway in dense morning fog, a bus and cars ahead with lights on, a person standing on the roadside, low visibility",
+   "seed": 2135
+  },
+  {
+   "file": "g4_08.png",
+   "group": "g4",
+   "prompt": "Vietnamese city road at sunset with strong backlight, sun glare in front of the camera, silhouettes of a bus, cars and a pedestrian crossing",
+   "seed": 2136
+  },
+  {
+   "file": "g5_01.png",
+   "group": "g5",
+   "prompt": "crowded Vietnamese city street at evening rush hour, city buses, cars, pedestrians on the sidewalk and crossing, traffic jam, Hanoi",
+   "seed": 2229
+  },
+  {
+   "file": "g5_02.png",
+   "group": "g5",
+   "prompt": "busy Ho Chi Minh City boulevard at rush hour, a public bus, taxis and cars, people crossing between vehicles, late afternoon light",
+   "seed": 2230
+  },
+  {
+   "file": "g5_03.png",
+   "group": "g5",
+   "prompt": "crowded Vietnamese city street at evening rush hour, city buses, cars, pedestrians on the sidewalk and crossing, traffic jam, Hanoi",
+   "seed": 2231
+  },
+  {
+   "file": "g5_04.png",
+   "group": "g5",
+   "prompt": "busy Ho Chi Minh City boulevard at rush hour, a public bus, taxis and cars, people crossing between vehicles, late afternoon light",
+   "seed": 2232
+  },
+  {
+   "file": "g5_05.png",
+   "group": "g5",
+   "prompt": "crowded Vietnamese city street at evening rush hour, city buses, cars, pedestrians on the sidewalk and crossing, traffic jam, Hanoi",
+   "seed": 2233
+  },
+  {
+   "file": "g5_06.png",
+   "group": "g5",
+   "prompt": "busy Ho Chi Minh City boulevard at rush hour, a public bus, taxis and cars, people crossing between vehicles, late afternoon light",
+   "seed": 2234
+  },
+  {
+   "file": "g5_07.png",
+   "group": "g5",
+   "prompt": "crowded Vietnamese city street at evening rush hour, city buses, cars, pedestrians on the sidewalk and crossing, traffic jam, Hanoi",
+   "seed": 2235
+  },
+  {
+   "file": "g5_08.png",
+   "group": "g5",
+   "prompt": "busy Ho Chi Minh City boulevard at rush hour, a public bus, taxis and cars, people crossing between vehicles, late afternoon light",
+   "seed": 2236
+  },
+  {
+   "file": "g1_09.png",
+   "group": "g1",
+   "prompt": "a small child about 7 years old running into the road from behind the rear of a parked city bus, the bus is parked at the right curb close to the camera, child partly hidden by the bus corner, Vietnamese residential street, daytime",
+   "seed": 2729,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_10.png",
+   "group": "g1",
+   "prompt": "a little girl with a school backpack stepping out from behind the front of a stopped bus parked on the right side of the street, directly in front of the car, Vietnamese neighborhood, overcast",
+   "seed": 2730,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_11.png",
+   "group": "g1",
+   "prompt": "a parked bus at the curb on a narrow Vietnamese street, a young boy suddenly appearing from behind the parked bus into the driving lane in front of the camera, daytime",
+   "seed": 2731,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_12.png",
+   "group": "g1",
+   "prompt": "a small child about 7 years old running into the road from behind the rear of a parked city bus, the bus is parked at the right curb close to the camera, child partly hidden by the bus corner, Vietnamese residential street, daytime",
+   "seed": 2732,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_13.png",
+   "group": "g1",
+   "prompt": "a little girl with a school backpack stepping out from behind the front of a stopped bus parked on the right side of the street, directly in front of the car, Vietnamese neighborhood, overcast",
+   "seed": 2733,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_14.png",
+   "group": "g1",
+   "prompt": "a parked bus at the curb on a narrow Vietnamese street, a young boy suddenly appearing from behind the parked bus into the driving lane in front of the camera, daytime",
+   "seed": 2734,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_15.png",
+   "group": "g1",
+   "prompt": "a small child about 7 years old running into the road from behind the rear of a parked city bus, the bus is parked at the right curb close to the camera, child partly hidden by the bus corner, Vietnamese residential street, daytime",
+   "seed": 2735,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_16.png",
+   "group": "g1",
+   "prompt": "a little girl with a school backpack stepping out from behind the front of a stopped bus parked on the right side of the street, directly in front of the car, Vietnamese neighborhood, overcast",
+   "seed": 2736,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_17.png",
+   "group": "g1",
+   "prompt": "a parked bus at the curb on a narrow Vietnamese street, a young boy suddenly appearing from behind the parked bus into the driving lane in front of the camera, daytime",
+   "seed": 2737,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_18.png",
+   "group": "g1",
+   "prompt": "a small child about 7 years old running into the road from behind the rear of a parked city bus, the bus is parked at the right curb close to the camera, child partly hidden by the bus corner, Vietnamese residential street, daytime",
+   "seed": 2738,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_19.png",
+   "group": "g1",
+   "prompt": "a little girl with a school backpack stepping out from behind the front of a stopped bus parked on the right side of the street, directly in front of the car, Vietnamese neighborhood, overcast",
+   "seed": 2739,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g1_20.png",
+   "group": "g1",
+   "prompt": "a parked bus at the curb on a narrow Vietnamese street, a young boy suddenly appearing from behind the parked bus into the driving lane in front of the camera, daytime",
+   "seed": 2740,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_09.png",
+   "group": "g2",
+   "prompt": "a pedestrian holding an umbrella walking across the road directly in front of the car at night, heavy rain, rain streaks in the headlights, wet asphalt reflections, Hanoi street, street lamps",
+   "seed": 2829,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_10.png",
+   "group": "g2",
+   "prompt": "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city",
+   "seed": 2830,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_11.png",
+   "group": "g2",
+   "prompt": "a pedestrian holding an umbrella walking across the road directly in front of the car at night, heavy rain, rain streaks in the headlights, wet asphalt reflections, Hanoi street, street lamps",
+   "seed": 2831,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_12.png",
+   "group": "g2",
+   "prompt": "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city",
+   "seed": 2832,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_13.png",
+   "group": "g2",
+   "prompt": "a pedestrian holding an umbrella walking across the road directly in front of the car at night, heavy rain, rain streaks in the headlights, wet asphalt reflections, Hanoi street, street lamps",
+   "seed": 2833,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_14.png",
+   "group": "g2",
+   "prompt": "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city",
+   "seed": 2834,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_15.png",
+   "group": "g2",
+   "prompt": "a pedestrian holding an umbrella walking across the road directly in front of the car at night, heavy rain, rain streaks in the headlights, wet asphalt reflections, Hanoi street, street lamps",
+   "seed": 2835,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_16.png",
+   "group": "g2",
+   "prompt": "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city",
+   "seed": 2836,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_17.png",
+   "group": "g2",
+   "prompt": "a pedestrian holding an umbrella walking across the road directly in front of the car at night, heavy rain, rain streaks in the headlights, wet asphalt reflections, Hanoi street, street lamps",
+   "seed": 2837,
+   "guidance": 7.5,
+   "round": 2
+  },
+  {
+   "file": "g2_18.png",
+   "group": "g2",
+   "prompt": "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city",
+   "seed": 2838,
+   "guidance": 7.5,
+   "round": 2
+  }
+ ],
+ "rounds": {
+  "g1": {
+   "round1_prompts": [
+    "a parked yellow-and-white city bus at the curb on a Vietnamese residential street, a young child in school uniform stepping out from behind the front of the bus into the road, motorbikes parked on sidewalk, daytime",
+    "a stationary bus parked on the right side of a narrow street in Hanoi, a small child running out from behind the rear of the bus into the lane, shop houses, afternoon"
+   ],
+   "round2_prompts": [
+    "a small child about 7 years old running into the road from behind the rear of a parked city bus, the bus is parked at the right curb close to the camera, child partly hidden by the bus corner, Vietnamese residential street, daytime",
+    "a little girl with a school backpack stepping out from behind the front of a stopped bus parked on the right side of the street, directly in front of the car, Vietnamese neighborhood, overcast",
+    "a parked bus at the curb on a narrow Vietnamese street, a young boy suddenly appearing from behind the parked bus into the driving lane in front of the camera, daytime"
+   ],
+   "reason": "vòng 1: 7/8 ảnh không có trẻ em bước ra từ sau bus đang đỗ"
+  },
+  "g2": {
+   "round1_prompts": [
+    "Hanoi street at night, heavy rain, visible rain streaks in headlights, a pedestrian in a raincoat crossing the road in front of the car, wet asphalt reflections, street lamps",
+    "Ho Chi Minh City street at night in a downpour, two pedestrians holding umbrellas crossing at a zebra crossing, a bus waiting at the side, neon reflections on wet road"
+   ],
+   "round2_prompts": [
+    "a pedestrian holding an umbrella walking across the road directly in front of the car at night, heavy rain, rain streaks in the headlights, wet asphalt reflections, Hanoi street, street lamps",
+    "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city"
+   ],
+   "reason": "vòng 1: 7/8 ảnh không có người băng qua đường hoặc người bị biến dạng"
+  }
+ },
+ "rejected": [
+  {
+   "file": "g1_01.png",
+   "reason": "bus đang chạy, không có trẻ em"
+  },
+  {
+   "file": "g1_02.png",
+   "reason": "bus đỗ nhưng không có trẻ em"
+  },
+  {
+   "file": "g1_03.png",
+   "reason": "bus chạy ngược chiều, chỉ có người lớn, không có trẻ em"
+  },
+  {
+   "file": "g1_04.png",
+   "reason": "trẻ em ngồi trên xe máy, không bước ra từ sau bus"
+  },
+  {
+   "file": "g1_05.png",
+   "reason": "bus đang chạy, không có trẻ em"
+  },
+  {
+   "file": "g1_06.png",
+   "reason": "bus đỗ nhưng không có trẻ em"
+  },
+  {
+   "file": "g1_08.png",
+   "reason": "nhìn qua kính lái nhưng không có trẻ em gần bus"
+  },
+  {
+   "file": "g1_09.png",
+   "reason": "có người đi bộ nhưng không có trẻ em bước ra từ sau bus"
+  },
+  {
+   "file": "g1_10.png",
+   "reason": "bus chạy ngược chiều, chỉ có người lớn, không có trẻ em"
+  },
+  {
+   "file": "g1_11.png",
+   "reason": "bus đỗ nhưng không có trẻ em"
+  },
+  {
+   "file": "g1_12.png",
+   "reason": "nhìn qua kính lái nhưng không có trẻ em gần bus"
+  },
+  {
+   "file": "g1_14.png",
+   "reason": "nhìn qua kính lái nhưng không có trẻ em gần bus"
+  },
+  {
+   "file": "g1_15.png",
+   "reason": "trẻ em ngồi trong xe ở tiền cảnh, không phải trên đường"
+  },
+  {
+   "file": "g1_17.png",
+   "reason": "bus chạy ngược chiều, chỉ có người lớn, không có trẻ em"
+  },
+  {
+   "file": "g1_18.png",
+   "reason": "nhìn qua kính lái nhưng không có trẻ em gần bus"
+  },
+  {
+   "file": "g1_20.png",
+   "reason": "bus chạy ngược chiều, chỉ có người lớn, không có trẻ em"
+  },
+  {
+   "file": "g2_01.png",
+   "reason": "đêm mưa nhưng không có người băng qua đường"
+  },
+  {
+   "file": "g2_02.png",
+   "reason": "người cầm ô bị nhòe chuyển động, đứng trên vỉa hè, không băng qua"
+  },
+  {
+   "file": "g2_03.png",
+   "reason": "đêm mưa nhưng không có người băng qua đường"
+  },
+  {
+   "file": "g2_04.png",
+   "reason": "đêm mưa nhưng không có người băng qua đường"
+  },
+  {
+   "file": "g2_05.png",
+   "reason": "đêm mưa nhưng không có người băng qua đường"
+  },
+  {
+   "file": "g2_06.png",
+   "reason": "người cầm ô ở giữa bị biến dạng thành cột sáng hồng"
+  },
+  {
+   "file": "g2_07.png",
+   "reason": "cảnh trong xe, gương chiếu hậu thấy mặt tài xế, không có người băng qua"
+  },
+  {
+   "file": "g2_09.png",
+   "reason": "chiếc ô dính trên nóc xe (lỗi vật thể), không có người băng qua"
+  },
+  {
+   "file": "g2_10.png",
+   "reason": "có một người đứng trên nóc bus (phi thực tế)"
+  },
+  {
+   "file": "g2_11.png",
+   "reason": "đêm mưa nhưng không có người băng qua đường"
+  },
+  {
+   "file": "g2_12.png",
+   "reason": "người đứng xa ở vạch qua đường, quá nhỏ và không rõ đang băng qua"
+  },
+  {
+   "file": "g2_13.png",
+   "reason": "đêm mưa nhưng không có người băng qua đường"
+  },
+  {
+   "file": "g2_15.png",
+   "reason": "đêm mưa nhưng không có người băng qua đường"
+  },
+  {
+   "file": "g3_03.png",
+   "reason": "chỉ có 1 người, không đủ 'nhiều người'"
+  },
+  {
+   "file": "g3_04.png",
+   "reason": "có xe đỗ nhưng không có người"
+  },
+  {
+   "file": "g3_08.png",
+   "reason": "đường rộng, gần như không có xe đỗ, không phải ngõ hẹp"
+  },
+  {
+   "file": "g4_01.png",
+   "reason": "xe và người chỉ vài pixel, gần như không có vật để gán"
+  },
+  {
+   "file": "g4_05.png",
+   "reason": "đường trống, không có xe hay người"
+  },
+  {
+   "file": "g5_03.png",
+   "reason": "góc nhìn từ trên cao, hàng trăm vật thể tí hon, không phải dashcam"
+  },
+  {
+   "file": "g5_07.png",
+   "reason": "rất đông, người/xe nhỏ chồng lấp, bố cục trùng g5_01 và g5_05"
+  },
+  {
+   "file": "g5_08.png",
+   "reason": "cảnh nằm trong gương chiếu hậu, không phải góc nhìn dashcam"
+  }
+ ],
+ "kept": [
+  {
+   "file": "g1_01.png",
+   "group": "g1",
+   "prompt": "a parked yellow-and-white city bus at the curb on a Vietnamese residential street, a young child in school uniform stepping out from behind the front of the bus into the road, motorbikes parked on sidewalk, daytime",
+   "seed": 1835,
+   "raw_file": "g1_07.png"
+  },
+  {
+   "file": "g2_01.png",
+   "group": "g2",
+   "prompt": "Ho Chi Minh City street at night in a downpour, two pedestrians holding umbrellas crossing at a zebra crossing, a bus waiting at the side, neon reflections on wet road",
+   "seed": 1936,
+   "raw_file": "g2_08.png"
+  },
+  {
+   "file": "g3_01.png",
+   "group": "g3",
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along one side, several people walking, street vendor, tube houses, electric wires overhead",
+   "seed": 2029,
+   "raw_file": "g3_01.png"
+  },
+  {
+   "file": "g3_02.png",
+   "group": "g3",
+   "prompt": "narrow residential lane in Hanoi Old Quarter, daytime, a parked white car and a parked van, pedestrians walking on the road, small shops",
+   "seed": 2030,
+   "raw_file": "g3_02.png"
+  },
+  {
+   "file": "g3_03.png",
+   "group": "g3",
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along one side, several people walking, street vendor, tube houses, electric wires overhead",
+   "seed": 2033,
+   "raw_file": "g3_05.png"
+  },
+  {
+   "file": "g3_04.png",
+   "group": "g3",
+   "prompt": "narrow residential lane in Hanoi Old Quarter, daytime, a parked white car and a parked van, pedestrians walking on the road, small shops",
+   "seed": 2034,
+   "raw_file": "g3_06.png"
+  },
+  {
+   "file": "g3_05.png",
+   "group": "g3",
+   "prompt": "narrow Vietnamese alley in daytime, cars parked along one side, several people walking, street vendor, tube houses, electric wires overhead",
+   "seed": 2035,
+   "raw_file": "g3_07.png"
+  },
+  {
+   "file": "g4_01.png",
+   "group": "g4",
+   "prompt": "Vietnamese city road at sunset with strong backlight, sun glare in front of the camera, silhouettes of a bus, cars and a pedestrian crossing",
+   "seed": 2130,
+   "raw_file": "g4_02.png"
+  },
+  {
+   "file": "g4_02.png",
+   "group": "g4",
+   "prompt": "Vietnamese rural highway in dense morning fog, a bus and cars ahead with lights on, a person standing on the roadside, low visibility",
+   "seed": 2131,
+   "raw_file": "g4_03.png"
+  },
+  {
+   "file": "g4_03.png",
+   "group": "g4",
+   "prompt": "Vietnamese city road at sunset with strong backlight, sun glare in front of the camera, silhouettes of a bus, cars and a pedestrian crossing",
+   "seed": 2132,
+   "raw_file": "g4_04.png"
+  },
+  {
+   "file": "g4_04.png",
+   "group": "g4",
+   "prompt": "Vietnamese city road at sunset with strong backlight, sun glare in front of the camera, silhouettes of a bus, cars and a pedestrian crossing",
+   "seed": 2134,
+   "raw_file": "g4_06.png"
+  },
+  {
+   "file": "g4_05.png",
+   "group": "g4",
+   "prompt": "Vietnamese rural highway in dense morning fog, a bus and cars ahead with lights on, a person standing on the roadside, low visibility",
+   "seed": 2135,
+   "raw_file": "g4_07.png"
+  },
+  {
+   "file": "g4_06.png",
+   "group": "g4",
+   "prompt": "Vietnamese city road at sunset with strong backlight, sun glare in front of the camera, silhouettes of a bus, cars and a pedestrian crossing",
+   "seed": 2136,
+   "raw_file": "g4_08.png"
+  },
+  {
+   "file": "g5_01.png",
+   "group": "g5",
+   "prompt": "crowded Vietnamese city street at evening rush hour, city buses, cars, pedestrians on the sidewalk and crossing, traffic jam, Hanoi",
+   "seed": 2229,
+   "raw_file": "g5_01.png"
+  },
+  {
+   "file": "g5_02.png",
+   "group": "g5",
+   "prompt": "busy Ho Chi Minh City boulevard at rush hour, a public bus, taxis and cars, people crossing between vehicles, late afternoon light",
+   "seed": 2230,
+   "raw_file": "g5_02.png"
+  },
+  {
+   "file": "g5_03.png",
+   "group": "g5",
+   "prompt": "busy Ho Chi Minh City boulevard at rush hour, a public bus, taxis and cars, people crossing between vehicles, late afternoon light",
+   "seed": 2232,
+   "raw_file": "g5_04.png"
+  },
+  {
+   "file": "g5_04.png",
+   "group": "g5",
+   "prompt": "crowded Vietnamese city street at evening rush hour, city buses, cars, pedestrians on the sidewalk and crossing, traffic jam, Hanoi",
+   "seed": 2233,
+   "raw_file": "g5_05.png"
+  },
+  {
+   "file": "g5_05.png",
+   "group": "g5",
+   "prompt": "busy Ho Chi Minh City boulevard at rush hour, a public bus, taxis and cars, people crossing between vehicles, late afternoon light",
+   "seed": 2234,
+   "raw_file": "g5_06.png"
+  },
+  {
+   "file": "g1_02.png",
+   "group": "g1",
+   "prompt": "a little girl with a school backpack stepping out from behind the front of a stopped bus parked on the right side of the street, directly in front of the car, Vietnamese neighborhood, overcast",
+   "seed": 2733,
+   "guidance": 7.5,
+   "round": 2,
+   "raw_file": "g1_13.png"
+  },
+  {
+   "file": "g1_03.png",
+   "group": "g1",
+   "prompt": "a little girl with a school backpack stepping out from behind the front of a stopped bus parked on the right side of the street, directly in front of the car, Vietnamese neighborhood, overcast",
+   "seed": 2736,
+   "guidance": 7.5,
+   "round": 2,
+   "raw_file": "g1_16.png"
+  },
+  {
+   "file": "g1_04.png",
+   "group": "g1",
+   "prompt": "a little girl with a school backpack stepping out from behind the front of a stopped bus parked on the right side of the street, directly in front of the car, Vietnamese neighborhood, overcast",
+   "seed": 2739,
+   "guidance": 7.5,
+   "round": 2,
+   "raw_file": "g1_19.png"
+  },
+  {
+   "file": "g2_02.png",
+   "group": "g2",
+   "prompt": "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city",
+   "seed": 2834,
+   "guidance": 7.5,
+   "round": 2,
+   "raw_file": "g2_14.png"
+  },
+  {
+   "file": "g2_03.png",
+   "group": "g2",
+   "prompt": "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city",
+   "seed": 2836,
+   "guidance": 7.5,
+   "round": 2,
+   "raw_file": "g2_16.png"
+  },
+  {
+   "file": "g2_04.png",
+   "group": "g2",
+   "prompt": "a pedestrian holding an umbrella walking across the road directly in front of the car at night, heavy rain, rain streaks in the headlights, wet asphalt reflections, Hanoi street, street lamps",
+   "seed": 2837,
+   "guidance": 7.5,
+   "round": 2,
+   "raw_file": "g2_17.png"
+  },
+  {
+   "file": "g2_05.png",
+   "group": "g2",
+   "prompt": "two people in raincoats crossing a zebra crossing in front of the camera at night in heavy rain, a city bus behind them, wet road reflections, Vietnamese city",
+   "seed": 2838,
+   "guidance": 7.5,
+   "round": 2,
+   "raw_file": "g2_18.png"
+  }
+ ]
+}
